@@ -3,10 +3,10 @@
 
 const CONFIG = {
     // Partner's name (will be used throughout the website)
-    partnerName: "Quety",
+    partnerName: "srisha",
     
     // Your name (optional, for signature)
-    yourName: "himanshuuuu",
+    yourName: "bhavyaaa",
     
     // Custom messages
     messages: {
@@ -30,11 +30,7 @@ const CONFIG = {
         you: "Forever yours"
     },
     
-    // Special messages for different kiss counts
-    kissMessages: {
-        10: "10 kisses! You're so sweet! 💕",
-        50: "50 kisses! I'm falling deeper in love! 💖",
-        100: "100 kisses! You're my everything! 💘"
+    
     },
     
     // Character interaction messages
